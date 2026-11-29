@@ -8,6 +8,7 @@ authors:
   - Laura K. Globig
   - Raunak M. Pillai
   - Victoria Oldemburgo de Mello
+  - Jerry Chen
   - Jay J. Van Bavel
 doi: 10.31234/osf.io/vmyek_v4
 publication: OSF Preprint
