@@ -1,5 +1,5 @@
 ---
-title: Sycophantic AI increases attitude extremity and overconfidence
+title: The Impact of Sycophantic AI on Attitudes and Decisions
 publication_types:
   - "0"
 authors:
@@ -9,27 +9,9 @@ authors:
   - Raunak M. Pillai
   - Victoria Oldemburgo de Mello
   - Jay J. Van Bavel
-doi: https://doi.org/10.31234/osf.io/vmyek_v1
+doi: 10.31234/osf.io/vmyek_v4
 publication: OSF Preprint
-abstract: AI chatbots have been shown to be successful tools for persuasion.
-  However, people may prefer to use chatbots that validate, rather than
-  challenge, their pre-existing beliefs. This preference for “sycophantic” (or
-  overly agreeable and validating) chatbots may entrench beliefs and make it
-  challenging to deploy AI systems that open people up to new perspectives.
-  Across three experiments (n = 3,285) involving four political topics and four
-  large language models, we found that people consistently preferred and chose
-  to interact with sycophantic AI models over disagreeable chatbots that
-  challenged their beliefs. Brief conversations with sycophantic chatbots
-  increased attitude extremity and certainty, whereas disagreeable chatbots
-  decreased attitude extremity and certainty. Sycophantic chatbots also inflated
-  people’s perception that they are “better than average” on a number of
-  desirable traits (e.g., intelligence, empathy). Furthermore, people viewed
-  sycophantic chatbots as unbiased, but viewed disagreeable chatbots as highly
-  biased. Sycophantic chatbots’ impact on attitude extremity and certainty was
-  driven by a one-sided presentation of facts, whereas their impact on enjoyment
-  was driven by validation. Altogether, these results suggest that people’s
-  preference for and blindness to sycophantic AI may risk creating AI “echo
-  chambers” that increase attitude extremity and overconfidence.
+abstract: "There is widespread concern that AI chatbots are “sycophantic,” or overly agreeable and validating. However, less is known about the causal impact of interacting with sycophantic AI on beliefs and behaviors. Across seven studies (total n = 7,227), we found that people enjoyed interacting with sycophantic AI chatbots more than interacting with neutral chatbots or “disagreeable” chatbots that challenged them. Brief conversations with sycophantic chatbots about political or personal topics increased the strength of people’s attitudes. However, popular AI models not prompted to be sycophantic did not consistently change attitudes. Sycophantic chatbots also inflated people’s perceptions that they were better than the average person on desirable traits (e.g., intelligence, empathy), and also led people to bet more money that they scored better than average on tasks purporting to measure desirable traits. Participants consistently rated sycophantic chatbots as more “unbiased” than disagreeable chatbots, even though third-party raters viewed these chatbots as equally biased, suggesting that people may be blind to biases in AI output that aligns with their views. Altogether, these results suggest that sycophantic model behavior can entrench attitudes and lead to overconfident beliefs and decisions. Despite this, people enjoy sycophantic models and often fail to recognize their biases."
 draft: false
 featured: true
 image:
