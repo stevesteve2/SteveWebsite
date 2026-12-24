@@ -1,7 +1,7 @@
 ---
 title: Steve Rathje
 role: Assistant Professor at Carnegie Mellon University
-avatar_filename: steve-rathje-2026.jpg
+avatar_filename: avatar.jpg
 bio: Psychology
 interests:
   - Psychology of Technology
