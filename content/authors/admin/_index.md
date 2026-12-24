@@ -1,7 +1,7 @@
 ---
 title: Steve Rathje
 role: Assistant Professor at Carnegie Mellon University
-avatar_filename: d222da0f-2571-4871-be84-6a035ae65432.jpg
+avatar_filename: steve-rathje-2026.jpg
 bio: Psychology
 interests:
   - Psychology of Technology
@@ -41,7 +41,7 @@ email: srathje@alumni.stanford.edu
 superuser: true
 highlight_name: false
 ---
-Steve Rathje is an Assistant Professor of [Human-Computer Interaction](https://hcii.cmu.edu/) in the School of Computer Science at Carnegie Mellon University, with a courtesy appointment in the [Department of Social and Decision Sciences](https://www.cmu.edu/dietrich/sds/). He leads the Psychology of Technology Lab, which investigates the psychological impact of emerging technologies, such as social media and AI.
+Steve Rathje is an Assistant Professor of [Human-Computer Interaction](https://hcii.cmu.edu/) in the School of Computer Science at Carnegie Mellon University, with a courtesy appointment in the [Department of Social and Decision Sciences](https://www.cmu.edu/dietrich/sds/). He leads the [Psychology of Technology Lab](https://psychoftechlab.com), which investigates the psychological impact of emerging technologies, such as social media and AI.
 
 Previously, Steve was an [NSF](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2404649&HistoricalAwards=false) and [AXA](https://axa-research.org/fund-your-research/post-doctoral-fellowships) postdoctoral fellow at New York University. He received his PhD from the University of Cambridge, where he was a Gates Cambridge Scholar. Before that, he studied Psychology and Symbolic Systems as an undergraduate at Stanford University.
 
